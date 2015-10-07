@@ -32,7 +32,7 @@ I prefer to set up up to run remotely as its much faster!
 
 [Offical info](http://ipython.org/ipython-doc/rel-1.1.0/interactive/public_server.html) steps don't quite work on the NOCS systems but probably will on your own computer.
 
-1. open ipython through the terminal
+1) open ipython through the terminal
 
     ipython
     from IPython.lib import passwd
@@ -42,16 +42,16 @@ I prefer to set up up to run remotely as its much faster!
  Just number and letters and it will work fine!
  It will output a key
 
-2. Copy this key
+2) Copy this key
 
  Ctrl+Z  will suspend this process and take you back to the terminal 
 
-3. Create a profile for a computer e.g. theia
+3) Create a profile for a computer e.g. theia
     
     ipython profile create nbtheia
     cd ~/.ipython/profile_nbtheia
 
-4. now edit the ipython_notebook_config.py
+4) now edit the ipython_notebook_config.py
 add or uncomment the following lines:
     
     c = get_config()
@@ -81,14 +81,14 @@ Create a directory in your home dir for your notebooks e.g.
     mkdir notebooks
     cd notebooks
 
-5. now lets start the server:
+5) now lets start the server:
 
     screen -S nbserver
     ipython notebook --profile=nbtheia
 
 This will start a screen session and launch the server
 
-6. On your own web browser go to 
+6) On your own web browser go to 
 
 http://139.166.240.187:9999/ (The IP address and port number)
 
