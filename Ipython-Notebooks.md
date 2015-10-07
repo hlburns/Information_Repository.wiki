@@ -1,6 +1,6 @@
 # Ipython Notebooks #
 
-## ~~What is it?~~ ##
+## What is it? ##
 There a load of useful tutorials online [Here](http://nbviewer.ipython.org/)
 
 Basically write your python script as if it were a notebook through a web 
@@ -35,7 +35,6 @@ I prefer to set up up to run remotely as its much faster!
 1. open ipython through the terminal
 
     ipython
-
     from IPython.lib import passwd
     passwd()
 
