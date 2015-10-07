@@ -1,10 +1,10 @@
-# IT Tips for Ocean Scientist at NOCS #
+# IT Tips for Ocean Scientists at NOCS #
 
 This is the full repository to [my github page](http://hlburns.github.io/ITintro/).
 
 ## Getting Started ##
 
-1. example_.cshrc
+1. [example_.cshrc](https://github.com/hlburns/ITintro/wiki/.example_.cshrc)
 2. example_.login
 The above help set up your UNIX environment
 3. top30.pdf
@@ -17,7 +17,7 @@ SSHFS
 ## Python ##
 1. Anaconda
 This is package of python modules, like your toolboxes in matlab. Recommended to use!
-2. Ipythonnotebooks
+2. [Ipythonnotebooks](https://github.com/hlburns/ITintro/wiki/Ipython-Notebooks)
 [These](http://nbviewer.ipython.org/github/hlburns/Notebooks/blob/master/Example_notebooks/Lorenz%20Differential%20Equations.ipynb) are a web based GUI for developing python scripts. You can add markdown comments (the same way I have written this wiki) and Latex maths to explain your code. It has inline plotting, terminal access and use a bash commands.
 These notebooks can be transferred into a normal python script with the click of a button and give you access to your scripts from any computer with VPN and a web browser! 
 3. Ipython_advanced
@@ -39,7 +39,7 @@ The NetCdf Operators are invaluable tools for quick manipulation of NetCDF files
 ncview allows you to view netcdf files! I have a tinkered my setup so much I require my own build of ncview to work, here's the commands I used to build it!
 
 ## Version Control ##
-1.Git
+1.[Git](https://github.com/hlburns/ITintro/wiki/Git)
 How to setup online git hub repository on NOCS
 [Free private repositories for students!](https://education.github.com/pack)
 
