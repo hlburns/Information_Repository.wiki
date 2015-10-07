@@ -70,7 +70,7 @@ add or uncomment the following lines:
     # It is a good idea to put it on a known, fixed port
     c.NotebookApp.port = 9999
 
-* If that key is no longer in your clipboard type: *
+*If that key is no longer in your clipboard type:*
 
     fg
 
@@ -140,7 +140,7 @@ I store a lot of stuff in there so it is probably best to have your own
 
 ## TROUBLESHOOTING ##
 
-1. **Backends:** Trouble with pyside/ matplotlib - you will need to edit:
+1) **Backends:** Trouble with pyside/ matplotlib - you will need to edit:
 
 ~/.config/matplotlib/matplotlibrc
 
@@ -152,7 +152,7 @@ you can find out using:
  
 Normally I find switching away from Pyside fixes most things!
 
-2. Kernal randomly dying with following error:
+2) Kernal randomly dying with following error:
 
     ipython notebook kernal died : cannot connect to X server localhost:20.0
 
