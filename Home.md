@@ -18,6 +18,7 @@ SSHFS
 1. Anaconda
 This is package of python modules, like your toolboxes in matlab. Recommended to use!
 2. [Ipythonnotebooks](https://github.com/hlburns/ITintro/wiki/Ipython-Notebooks)
+
 [These](http://nbviewer.ipython.org/github/hlburns/Notebooks/blob/master/Example_notebooks/Lorenz%20Differential%20Equations.ipynb) are a web based GUI for developing python scripts. You can add markdown comments (the same way I have written this wiki) and Latex maths to explain your code. It has inline plotting, terminal access and use a bash commands.
 These notebooks can be transferred into a normal python script with the click of a button and give you access to your scripts from any computer with VPN and a web browser! 
 3. Ipython_advanced
