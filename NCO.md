@@ -14,11 +14,11 @@ but have a really easy to use interface.
     ncra -O File.nc File.nc
     ncra -d T,1,12 File.nc Averagedfile.nc
 
-[-O] Overwrite with averaged file
-[-d what dimensions along]
-[-v which variables]
-[1,12 from 1 to 12 timesteps i.e. monthly 
- to yearly]
+* [-O] Overwrite with averaged file
+* [-d what dimensions along]
+* [-v which variables]
+* [1,12 from 1 to 12 timesteps i.e. monthly 
+   to yearly]
 
 ## Concatenating ##
 
