@@ -35,11 +35,11 @@ A few tips for users of Ipython Notebooks.
 E.g.Once you've learnt python and set up a notebook server, you might want to set up you're own environment rather than the default one. As well as debugging 
 
 ## BASH ##
-1. bash
+1. [bash](https://github.com/hlburns/ITintro/wiki/bash)
 
 A little info on bash
 
-2. .bashrc
+2. [.bashrc](https://github.com/hlburns/ITintro/wiki/bash)
 
 If you swap to bash here's a .bashrc to get you started
 
@@ -52,7 +52,7 @@ Useful commands I've found and want to remember!
 
 The NetCdf Operators are invaluable tools for quick manipulation of NetCDF files. Here I add a list of commands I use and want for reference! Perhaps a good starting point!
 
-2. ncview_intsall
+2. [ncview_intsall](https://github.com/hlburns/ITintro/blob/master/ncview_intsall)
 
 ncview allows you to view netcdf files! I have a tinkered my setup so much I require my own build of ncview to work, here's the commands I used to build it!
 
@@ -65,11 +65,24 @@ How to setup online git hub repository on NOCS
 ## High Performance Computing ##
 See the IT pages first!!
 
-1. example_SLURMMPI
+1. [example_SLURMMPI](https://github.com/hlburns/ITintro/blob/master/example_SLURMMPI)
+
 Parallel MPI runs on Mobilis
-2. example_SLURMSMALL 
+
+2. [example_SLURMSMALL](https://github.com/hlburns/ITintro/blob/master/example_SLURMSMALL)
+
 Small analysis jobs on one core
-3. useful_slurm
+
+3. useful_slurm]()
+
 Run a series of jobs automatically etc
-4. example_PBSMPI
-Iridis uss PRS rather than slurm
+
+4. [example_PBSMPI](https://github.com/hlburns/ITintro/blob/master/example_PBSMPI)
+
+Iridis uses PRS rather than slurm
+
+## Other ##
+
+1. [Thesis Template](https://github.com/hlburns/ITintro/blob/master/thesisTemplate.tex)
+
+Dr Maike Sonnewald kindly provided her latex master template for the correct to the guidlines Phd Thesis!
