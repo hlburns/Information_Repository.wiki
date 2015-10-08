@@ -62,12 +62,11 @@ to help others save time:
  
   If you are using a more complex setup that might not be the right config file
   you can find out using:
+  *Normally I find switching away from Pyside fixes most things!*
+
 
     import matplotlib
     matplotlib.matplotlib_fname()
-
-Normally I find switching away from Pyside fixes most things!
-
 
 * Kernal randomly dying with following error:
     
