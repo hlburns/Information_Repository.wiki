@@ -16,31 +16,44 @@ SSHFS
 
 ## Python ##
 1. Anaconda
+
 This is package of python modules, like your toolboxes in matlab. Recommended to use!
+
 2. [Ipythonnotebooks](https://github.com/hlburns/ITintro/wiki/Ipython-Notebooks)
-3. [Ipython Advanced tips](https://github.com/hlburns/ITintro/wiki/Ipython-Advanced)
+
 [These](http://nbviewer.ipython.org/github/hlburns/Notebooks/blob/master/Example_notebooks/Lorenz%20Differential%20Equations.ipynb) are a web based GUI for developing python scripts. You can add markdown comments (the same way I have written this wiki) and Latex maths to explain your code. It has inline plotting, terminal access and use a bash commands.
 These notebooks can be transferred into a normal python script with the click of a button and give you access to your scripts from any computer with VPN and a web browser! 
-3. Ipython_advanced
+
+3. [Ipython Advanced tips](https://github.com/hlburns/ITintro/wiki/Ipython-Advanced)
+
 A few tips for users of Ipython Notebooks.
 E.g.Once you've learnt python and set up a notebook server, you might want to set up you're own environment rather than the default one. As well as debugging 
 
 ## BASH ##
 1. bash
+
 A little info on bash
+
 2. .bashrc
+
 If you swap to bash here's a .bashrc to get you started
+
 3. [command_line_tools](https://github.com/hlburns/ITintro/wiki/Command-line-tools)
+
 Useful commands I've found and want to remember!
 
 ## NCO ##
 1. [NCO_Useful](https://github.com/hlburns/ITintro/wiki/NCO)
+
 The NetCdf Operators are invaluable tools for quick manipulation of NetCDF files. Here I add a list of commands I use and want for reference! Perhaps a good starting point!
+
 2. ncview_intsall
+
 ncview allows you to view netcdf files! I have a tinkered my setup so much I require my own build of ncview to work, here's the commands I used to build it!
 
 ## Version Control ##
 1.[Git](https://github.com/hlburns/ITintro/wiki/Git)
+
 How to setup online git hub repository on NOCS
 [Free private repositories for students!](https://education.github.com/pack)
 
