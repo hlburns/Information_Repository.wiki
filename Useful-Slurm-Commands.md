@@ -1,10 +1,12 @@
-#~~~~~~~~~~~Useful Slurm commands~~~~~~~~~~~~#
-# For Slurm HPC job scheduler 
-~~Starting notes:~~
-1) job scripts need to be executable
-2) any useful stuff please add
+#Useful Slurm commands#
 
-# The Basics #
+For Slurm HPC job scheduler 
+
+Starting notes:
+1. job scripts need to be executable
+2. any useful stuff please add
+
+## The Basics ##
 
     sbatch jobscript # [submit your job right now 
                          to default queue.]
@@ -17,7 +19,7 @@
 ***
 
 
-# Submission #
+## Submission ##
 
     sbatch --begin=NOW+4hours jobscript
 
