@@ -5,13 +5,17 @@ This is the full repository to [my github page](http://hlburns.github.io/ITintro
 ## Getting Started ##
 
 1. [example_.cshrc](https://github.com/hlburns/ITintro/wiki/.example_.cshrc)
-2. example_.login
+2. [example_.login](https://github.com/hlburns/ITintro/blob/master/example_.login)
+
 The above help set up your UNIX environment
-3. top30.pdf
+
+3. [top30.pdf](https://github.com/hlburns/ITintro/blob/master/top30.pdf)
+
 The most useful basic Unix comands!
 
 ## Remote File systems ##
-SSHFS
+
+[SSHFS]():
 [A useful file mounter for accessing your NOC files from home!](https://www.digitalocean.com/community/tutorials/how-to-use-sshfs-to-mount-remote-file-systems-over-ssh)
 
 ## Python ##
