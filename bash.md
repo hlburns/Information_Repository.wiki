@@ -7,8 +7,8 @@ simply type:
    bash
 
 and now you're in bash, but it's not read in your .bashrc!
-
-    source ./.bashrc # will read it!
+````bash
+    source ./.bashrc # will read it!````
 
 An example .bashrc can be found [here](https://github.com/hlburns/ITintro/blob/master/example_.bashrc)
 
