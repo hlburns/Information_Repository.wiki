@@ -1,6 +1,7 @@
 # IT Tips for Ocean Scientists at NOCS #
 
 This is the full repository to [my github page](http://hlburns.github.io/ITintro/).
+A set of notes for both myself and others written in [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ## Getting Started ##
 
