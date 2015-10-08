@@ -30,7 +30,7 @@ E.g.Once you've learnt python and set up a notebook server, you might want to se
 A little info on bash
 2. .bashrc
 If you swap to bash here's a .bashrc to get you started
-3. command_line_tools
+3. [command_line_tools](https://github.com/hlburns/ITintro/wiki/Command-line-tools)
 Useful commands I've found and want to remember!
 
 ## NCO ##
