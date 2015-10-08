@@ -33,11 +33,13 @@ I prefer to set up up to run remotely as its much faster!
 [Offical info](http://ipython.org/ipython-doc/rel-1.1.0/interactive/public_server.html) steps don't quite work on the NOCS systems but probably will on your own computer.
 
 1) open ipython through the terminal
-
+````bash
     ipython
+````
+````python
     from IPython.lib import passwd
     passwd()
-
+````
  It will ask you for a password - the nocs system has trouble with symbols
  Just number and letters and it will work fine!
  It will output a key
