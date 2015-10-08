@@ -60,10 +60,10 @@ to help others save time:
 
    /noc/users/hb1g13/.config/matplotlib/matplotlibrc
  
-  If you are using a more complex setup that might not be the right config file
-  you can find out using:
   *Normally I find switching away from Pyside fixes most things!*
 
+If you are using a more complex setup that might not be the right config file
+you can find out using:
 
     import matplotlib
     matplotlib.matplotlib_fname()
