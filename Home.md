@@ -73,7 +73,7 @@ Parallel MPI runs on Mobilis
 
 Small analysis jobs on one core
 
-3. useful_slurm]()
+3. [useful_slurm](https://github.com/hlburns/ITintro/wiki/Useful-Slurm-Commands)
 
 Run a series of jobs automatically etc
 
