@@ -5,8 +5,7 @@
 ## Spelling ##
 ````bash
     aspell -c file.txt # [Interactive spellcheck]
-    aspell -t -c file.tex # [-t tell it to ignore
-                     latex macros]
+    aspell -t -c file.tex # [-t tell it to ignore latex macros]
 ````    
 ## grep editing ##
 ````bash
