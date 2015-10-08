@@ -7,48 +7,48 @@
 
 ## 1) Virtual Environments ##
 If you want update and extral packages you can install them by setting up a virtual environment:
-
+````csh
     setup v2014.10.29 anaconda
     conda create -n my_anaconda --clone=/nerc/packages/anaconda/v2014.10.29/anaconda
-
+````
 *Bash:*
-
-    source activate my_anaconda # In bash shell, add to .bashrc
-                              you're done!
+````bash
+    source activate my_anaconda # In bash shell, add to .bashrc and you're done!
+````
 *CSH (nocs default):*
-
+````csh
      source ~/.conda/envs/bin/activate my_anaconda 
-
+````
 then add to .cshrc
-     
+````csh     
       source ~/.conda/envs/bin/activate my_anaconda
       setenv PATH "/noc/users/${USER}/.conda/envs/my_root/bin:${PATH}"
-
+````
 **You will need to restart any notebooks for this to take effect!**
 
 You can now:
-
+````bash
      conda install <package>
      pip install <package>
      conda update <package>
-
+````
 
 ***
 
 ## 2) No screen ##
 
 You can run a notebook server fully in the background:
-
+````bash
     ipython notebook --profile=<profilename> > ~/output.txt &
-
+````
 now this will be hard to kill so you need to know this command:
-
+````bash
     ps fe -u $USER 
-
+````
 This will list all your processes to kill one of them:
-
+````bash
     kill -9 <process ID>
-
+````
 ***
 
 ## 3) Debugging ##
@@ -64,10 +64,10 @@ to help others save time:
 
 If you are using a more complex setup that might not be the right config file
 you can find out using:
-
+````python
     import matplotlib
     matplotlib.matplotlib_fname()
-
+````
 * Kernal randomly dying with following error:
     
     ipython notebook kernal died : cannot connect to X server localhost:20.0
