@@ -34,7 +34,7 @@ If you swap to bash here's a .bashrc to get you started
 Useful commands I've found and want to remember!
 
 ## NCO ##
-1. NCO_Useful
+1. [NCO_Useful](https://github.com/hlburns/ITintro/wiki/NCO)
 The NetCdf Operators are invaluable tools for quick manipulation of NetCDF files. Here I add a list of commands I use and want for reference! Perhaps a good starting point!
 2. ncview_intsall
 ncview allows you to view netcdf files! I have a tinkered my setup so much I require my own build of ncview to work, here's the commands I used to build it!
