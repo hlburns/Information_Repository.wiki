@@ -72,8 +72,7 @@ you can find out using:
     
     ipython notebook kernal died : cannot connect to X server localhost:20.0
 
-**FIX:** ````ipython 
-%matplotlib inline````
+**FIX:** ````%matplotlib inline````
 
  This is some crazy X forwarding error - I don't know why it's not being 
  picked up in profile config file :s
