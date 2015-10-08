@@ -3,7 +3,9 @@
 For Slurm HPC job scheduler 
 
 Starting notes:
+
 1. job scripts need to be executable
+
 2. any useful stuff please add
 
 ## The Basics ##
