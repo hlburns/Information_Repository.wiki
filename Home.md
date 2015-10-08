@@ -15,11 +15,12 @@ The most useful basic Unix comands!
 
 ## Remote File systems ##
 
-[SSHFS]():
+[SSHFS](https://github.com/hlburns/ITintro/wiki/SSHFS):
+
 [A useful file mounter for accessing your NOC files from home!](https://www.digitalocean.com/community/tutorials/how-to-use-sshfs-to-mount-remote-file-systems-over-ssh)
 
 ## Python ##
-1. Anaconda
+1. [Anaconda](https://github.com/hlburns/ITintro/blob/master/Anaconda)
 
 This is package of python modules, like your toolboxes in matlab. Recommended to use!
 
