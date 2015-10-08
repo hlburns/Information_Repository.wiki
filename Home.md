@@ -4,60 +4,64 @@ This is the full repository to [my github page](http://hlburns.github.io/ITintro
 
 ## Getting Started ##
 
-1. [example_.cshrc](https://github.com/hlburns/ITintro/wiki/.example_.cshrc)
-2. [example_.login](https://github.com/hlburns/ITintro/blob/master/example_.login)
+* [example_.cshrc](https://github.com/hlburns/ITintro/wiki/.example_.cshrc)
+* [example_.login](https://github.com/hlburns/ITintro/blob/master/example_.login)
 
 The above help set up your UNIX environment
 
-3. [top30.pdf](https://github.com/hlburns/ITintro/blob/master/top30.pdf)
+* [top30.pdf](https://github.com/hlburns/ITintro/blob/master/top30.pdf)
 
 The most useful basic Unix comands!
 
 ## Remote File systems ##
 
-[SSHFS](https://github.com/hlburns/ITintro/wiki/SSHFS):
+* [SSHFS](https://github.com/hlburns/ITintro/wiki/SSHFS):
 
 [A useful file mounter for accessing your NOC files from home!](https://www.digitalocean.com/community/tutorials/how-to-use-sshfs-to-mount-remote-file-systems-over-ssh)
 
 ## Python ##
-1. [Anaconda](https://github.com/hlburns/ITintro/blob/master/Anaconda)
+
+* [Anaconda](https://github.com/hlburns/ITintro/blob/master/Anaconda)
 
 This is package of python modules, like your toolboxes in matlab. Recommended to use!
 
-2. [Ipythonnotebooks](https://github.com/hlburns/ITintro/wiki/Ipython-Notebooks)
+* [Ipythonnotebooks](https://github.com/hlburns/ITintro/wiki/Ipython-Notebooks)
 
 [These](http://nbviewer.ipython.org/github/hlburns/Notebooks/blob/master/Example_notebooks/Lorenz%20Differential%20Equations.ipynb) are a web based GUI for developing python scripts. You can add markdown comments (the same way I have written this wiki) and Latex maths to explain your code. It has inline plotting, terminal access and use a bash commands.
 These notebooks can be transferred into a normal python script with the click of a button and give you access to your scripts from any computer with VPN and a web browser! 
 
-3. [Ipython Advanced tips](https://github.com/hlburns/ITintro/wiki/Ipython-Advanced)
+* [Ipython Advanced tips](https://github.com/hlburns/ITintro/wiki/Ipython-Advanced)
 
 A few tips for users of Ipython Notebooks.
 E.g.Once you've learnt python and set up a notebook server, you might want to set up you're own environment rather than the default one. As well as debugging 
 
 ## BASH ##
-1. [bash](https://github.com/hlburns/ITintro/wiki/bash)
+
+* [bash](https://github.com/hlburns/ITintro/wiki/bash)
 
 A little info on bash
 
-2. [.bashrc](https://github.com/hlburns/ITintro/wiki/bash)
+* [.bashrc](https://github.com/hlburns/ITintro/wiki/bash)
 
 If you swap to bash here's a .bashrc to get you started
 
-3. [command_line_tools](https://github.com/hlburns/ITintro/wiki/Command-line-tools)
+* [command_line_tools](https://github.com/hlburns/ITintro/wiki/Command-line-tools)
 
 Useful commands I've found and want to remember!
 
 ## NCO ##
-1. [NCO_Useful](https://github.com/hlburns/ITintro/wiki/NCO)
+
+* [NCO_Useful](https://github.com/hlburns/ITintro/wiki/NCO)
 
 The NetCdf Operators are invaluable tools for quick manipulation of NetCDF files. Here I add a list of commands I use and want for reference! Perhaps a good starting point!
 
-2. [ncview_intsall](https://github.com/hlburns/ITintro/blob/master/ncview_intsall)
+* [ncview_intsall](https://github.com/hlburns/ITintro/blob/master/ncview_intsall)
 
 ncview allows you to view netcdf files! I have a tinkered my setup so much I require my own build of ncview to work, here's the commands I used to build it!
 
 ## Version Control ##
-1.[Git](https://github.com/hlburns/ITintro/wiki/Git)
+
+* [Git](https://github.com/hlburns/ITintro/wiki/Git)
 
 How to setup online git hub repository on NOCS
 [Free private repositories for students!](https://education.github.com/pack)
@@ -65,24 +69,24 @@ How to setup online git hub repository on NOCS
 ## High Performance Computing ##
 See the IT pages first!!
 
-1. [example_SLURMMPI](https://github.com/hlburns/ITintro/blob/master/example_SLURMMPI)
+* [example_SLURMMPI](https://github.com/hlburns/ITintro/blob/master/example_SLURMMPI)
 
 Parallel MPI runs on Mobilis
 
-2. [example_SLURMSMALL](https://github.com/hlburns/ITintro/blob/master/example_SLURMSMALL)
+* [example_SLURMSMALL](https://github.com/hlburns/ITintro/blob/master/example_SLURMSMALL)
 
 Small analysis jobs on one core
 
-3. [useful_slurm](https://github.com/hlburns/ITintro/wiki/Useful-Slurm-Commands)
+* [useful_slurm](https://github.com/hlburns/ITintro/wiki/Useful-Slurm-Commands)
 
 Run a series of jobs automatically etc
 
-4. [example_PBSMPI](https://github.com/hlburns/ITintro/blob/master/example_PBSMPI)
+* [example_PBSMPI](https://github.com/hlburns/ITintro/blob/master/example_PBSMPI)
 
 Iridis uses PRS rather than slurm
 
 ## Other ##
 
-1. [Thesis Template](https://github.com/hlburns/ITintro/blob/master/thesisTemplate.tex)
+* [Thesis Template](https://github.com/hlburns/ITintro/blob/master/thesisTemplate.tex)
 
 Dr Maike Sonnewald kindly provided her latex master template for the correct to the guidlines Phd Thesis!
