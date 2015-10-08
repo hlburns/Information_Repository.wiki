@@ -6,7 +6,8 @@
 ````bash
     aspell -c file.txt # [Interactive spellcheck]
     aspell -t -c file.tex # [-t tell it to ignore
-````                       latex macros]
+                     latex macros]
+````    
 ## grep editing ##
 ````bash
     grep -v "phrases to be removed" File1 > Fileminusline
