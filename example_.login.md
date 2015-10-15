@@ -6,7 +6,7 @@ This file can automatically load software through the `` setup `` and the `` mod
 
 Below is an example file from Jeff:
 
-````
+````csh
 ##  Setup my Linux environment
 ##  ==========================
 if ( $?NERCARCH ) then
