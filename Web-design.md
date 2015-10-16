@@ -1,6 +1,31 @@
 # Learning to Web design #
 
-[Open source web design software](http://kompozer.sourceforge.net/)
+Install Jekyll
+*This invloves installing a lot of stuff, (with out root access this is significantly more tricky! so I use my own machine never NOCs!)*
+
+````bash
+sudo apt-get install bundler
+sudo apt-get install ruby2.0-dev # NB missing headers in ruby2.0, must use dev!
+
+emacs Gemfile:
+
+source 'https://rubygems.org'
+gem 'github-pages'
+
+bundle install
+bundle update
+````
+
+I had to then run ```` sudo apt-get install nodejs ````` (this is a ubuntu specific thing!)
+
+You can now run:
+
+````bash
+bundle exec jekyll serve
+````
+and go to http://0.0.0.0:4000/
+
+Now you can build with markdown and view by refreshing the page!
 
 [Open source .css files](http://www.smashingmagazine.com/2008/12/100-free-high-quality-xhtmlcss-templates/)
 
