@@ -35,3 +35,13 @@
 ````bash
     ps fe -u $USER # [list all my processes]
 ````
+
+# [awk](http://www.grymoire.com/Unix/Awk.html) #
+
+Compare two columns of different files and print if it matches
+
+````bash
+awk 'NR==FNR{c[$1]++;next};c[$1] == 0' file1 file2 
+````
+
+this gives some specific info for the computer to read in file and save in a "c array" the ````c[$1]```` tell its to look at column 1
