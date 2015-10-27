@@ -25,6 +25,25 @@
 ````bash
     sed -i.bak 's/orignal_string/replacement_string/g' file
 ````
+Here is an example script of how I autogenerate Job submission scripts (autogenfile.sh):
+
+````bash
+#!/bin/bash                                                                                           
+
+for i in {0..300}
+    do
+       val=$i
+       val2=$(($i + 1))
+       sed -e s/next$val/next$val2/g <J$val >J$val2
+
+    done
+
+
+````
+
+This takes file J0 finds the line next0 and replaces it with next2 in new file called J2 and so on...
+You need to `````bash chmod 755 autogenfile.sh```` and then just run it to autogenerate files from your starting file.
+ 
 # bash #
 ````bash
     while [ -d /proc/PROCID ]; do sleep 1; done && command &
