@@ -42,7 +42,7 @@ for i in {0..300}
 ````
 
 This takes file J0 finds the line next0 and replaces it with next2 in new file called J2 and so on...
-You need to `````bash chmod 755 autogenfile.sh```` and then just run it to autogenerate files from your starting file.
+You need to ````` chmod 755 autogenfile.sh```` and then just run it to autogenerate files from your starting file.
  
 # bash #
 ````bash
