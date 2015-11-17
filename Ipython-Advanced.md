@@ -33,6 +33,8 @@ You can now:
      conda update <package>
 ````
 
+For full integration with NOCs systems you need 3 environments: 1 for the old systems themis, tethys, theia etc and 2 for CentOS thalassa/ thalassa2 and typhoon *NB note ipython verison 4 has different syntax (thalassa new version!!!)*
+
 ***
 
 ## 2) No screen ##
@@ -52,6 +54,7 @@ This will list all your processes to kill one of them:
 ***
 
 ## 3) Debugging ##
+
 
 Any time I find a problem I'll add the problem and fix here 
 to help others save time:
@@ -76,3 +79,22 @@ you can find out using:
 
  This is some crazy X forwarding error - I don't know why it's not being 
  picked up in profile config file :s
+
+
+## Ipython 4.0 ##
+
+Ipython and juypter have split to decrease functionality. The major effect is the removal of profiles!
+
+you now must write in the full path to the files you wish to include 
+
+````bash
+
+ipython notebook --profile=profile name
+
+# becomes:
+
+jupyter notebook --config=~/.ipython/profile_profilename/ipython_notebook_config.py 
+
+````
+
+ 
