@@ -64,3 +64,15 @@ awk 'NR==FNR{c[$1]++;next};c[$1] == 0' file1 file2
 ````
 
 this gives some specific info for the computer to read in file and save in a "c array" the ````c[$1]```` tell its to look at column 1
+
+# File sizes #
+
+````bash
+
+du -sh * # Size of folders in directory
+
+du -sh {.??,}* # include hidden folders!
+
+````
+
+in home directory (see hidden folders!)
