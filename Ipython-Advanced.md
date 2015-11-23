@@ -35,6 +35,16 @@ You can now:
 
 For full integration with NOCs systems you need 3 environments: 1 for the old systems themis, tethys, theia etc and 2 for CentOS thalassa/ thalassa2 and typhoon *NB note ipython verison 4 has different syntax (thalassa new version!!!)*
 
+Keep track of the size by 
+
+````bash
+
+du -sh {.??,}*
+
+````
+
+in home directory (see hidden folders!)
+
 ***
 
 ## 2) No screen ##
