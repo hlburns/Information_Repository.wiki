@@ -35,6 +35,20 @@ You can now:
 
 For full integration with NOCs systems you need 3 environments: 1 for the old systems themis, tethys, theia etc and 2 for CentOS thalassa/ thalassa2 and typhoon *NB note ipython verison 4 has different syntax (thalassa new version!!!)*
 
+I added the following lines to my .bashrc to accommodate the short term requirement for multiple environments. There are a few library discrepancies between CentOS and SUSE when using Anaconda  
+
+````bash
+
+        if [ "$(lsb_release -ic | grep CentOS | wc -l)" -gt "0" ]; then
+            if [ "$(hostname)" = "typhoon" ]; then
+                source .conda/envs/my_anaconda3/bin/activate my_anaconda3
+            else
+                source .conda/envs/my_anaconda2/bin/activate my_anaconda2
+            fi
+        else
+            source .conda/envs/my_anaconda/bin/activate my_anaconda
+
+````
 Keep track of the size by 
 
 ````bash
