@@ -20,4 +20,4 @@ export GSL_IEEE_MODE=double-precision,mask-underflow,mask-denormalized,mask-inva
 
 Run code in debug mode (set in eedata)
 
-**NB: I had to install gsl (straight forward with gcc compilers**
+*NB: I had to install gsl (straight forward with gcc compilers*
