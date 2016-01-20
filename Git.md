@@ -6,7 +6,7 @@ Noc has git but an old version (this can cause problems)
 Please use version 1.8 or later - I use 2.1
 
 **NB these commands were done in bash shell 
-   please see bash file of swapping shells
+   please see bash file for swapping shells
    or see csh version below.**
 
 **NB** If you get a weird error first port of call
