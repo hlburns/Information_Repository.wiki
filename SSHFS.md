@@ -50,12 +50,17 @@ Create a folder in your home directory
 
 Add the following to your .bashrc
 
-    alias mountnoc='sshfs -o username@tethys.noc.soton.ac.uk:/ NOC' 
+    alias mountnoc='sshfs $USER@ssh.noc.soton.ac.uk:/ NOC' 
 
+**$USER** is your nocs username
 You can set whatever machine you like, and you can set it to your home directory 
 here it's just set the the top directory and I've set a load of aliases such as
 home and scratch to navigate through quickly.
-The -o sets ssfs to follow symbolic links - if you set to the top directory then 
+
+
+* -o sets ssfs to follow symbolic links - if you set to the top directory then 
+
+**I recomend setting top dir and symbolic linking your home dir**
 you don't really need this option!
 Any trouble with it you can unmount it:
 
@@ -67,6 +72,7 @@ Still miss behaving simply:
     rm -rf NOC
     mkdir NOC
     mountnoc
+
 
 Removing the mountpoint won't try and delete the file system itself 
 **NB** removing files within the mountpoint does delete the files!
