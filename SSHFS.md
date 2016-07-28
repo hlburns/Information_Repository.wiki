@@ -48,7 +48,7 @@ Create a folder in your home directory
 
     mkdir NOC
 
-Add the following to your .bashrc
+Add the following to your .bashrc or .bash_profile on mac
 
     alias mountnoc='sshfs $USER@ssh.noc.soton.ac.uk:/ NOC' 
 
