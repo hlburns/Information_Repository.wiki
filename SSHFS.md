@@ -58,10 +58,10 @@ here it's just set the the top directory and I've set a load of aliases such as
 home and scratch to navigate through quickly.
 
 
-* -o sets ssfs to follow symbolic links - if you set to the top directory then 
+* -o  flasg will set sshfs to follow symbolic links - if you set to the top directory then 
 
 **I recomend setting top dir and symbolic linking your home dir**
-you don't really need this option!
+
 Any trouble with it you can unmount it:
 
     sudo umount NOC
