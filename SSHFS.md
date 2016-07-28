@@ -78,7 +78,7 @@ Removing the mountpoint won't try and delete the file system itself
 **NB** removing files within the mountpoint does delete the files!
 
 **NB:**
-If you use this command outside of NOCS you'll need to be on vpn:
+If you use this command for a machine other than charon outside of NOCS you'll need to be on vpn:
 
     sshfs -o username@tethys.noc.soton.ac.uk:/ NOC
 
