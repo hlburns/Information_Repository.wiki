@@ -2,13 +2,13 @@ When running ocean models you can end up with TBs of data, that you might not qu
 
 1. Time average netcdf files
 
-        ````bash
+````bash
         #!/bin/bash
         for file in folder_pattern/fpat
          do 
           ncra -O "${file}" "${file}"
          done
-        ````
+````
 
 2. Remove excess standard output. I only want one tile of info:
 ````bash
