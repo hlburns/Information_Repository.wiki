@@ -7,8 +7,8 @@ When running ocean models you can end up with TBs of data, that you might not qu
 for file in folder_pattern/fpat
 do 
   ncra -O "${file}" "${file}"
-done
-````bash
+done````bash
+
 
 2. Remove excess standard output. I only want one tile of info:
 ````bash
@@ -17,8 +17,9 @@ for file in folder_pattern/fname
 do 
   mv -i "${file}" "${file/fname/output}"
 done
-rm -f folder_pattern/fpat
-````bash
+rm -f folder_pattern/fpat````bash
+
+
 This takes you file STDOUT0001 (fname) and changes its name to output and then removes the rest using wild cards to establish you folder and file pattern.
 
 3. Now you have directories with timeaveraged outputs and only one STDOUT per run. Lets tar and compress them:
