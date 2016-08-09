@@ -7,8 +7,8 @@ When running ocean models you can end up with TBs of data, that you might not qu
 for file in folder_pattern/fpat
 do 
   ncra -O "${file}" "${file}"
-done````bash
-
+done
+````
 
 2. Remove excess standard output. I only want one tile of info:
 ````bash
@@ -17,8 +17,8 @@ for file in folder_pattern/fname
 do 
   mv -i "${file}" "${file/fname/output}"
 done
-rm -f folder_pattern/fpat````bash
-
+rm -f folder_pattern/fpat
+````
 
 This takes you file STDOUT0001 (fname) and changes its name to output and then removes the rest using wild cards to establish you folder and file pattern.
 
@@ -26,7 +26,7 @@ This takes you file STDOUT0001 (fname) and changes its name to output and then r
 ````bash
 #!/bin/bash
 tar cvfj spinup.bz2 folder_pattern
-````bash
+````
 You can either set a folder pattern or make a spinup dir with any readme or input files.
 
 **NOTE** bz2 is max compression so slower than tar.gz
@@ -34,4 +34,4 @@ You can either set a folder pattern or make a spinup dir with any readme or inpu
 4. Extract you data if you need it:
 ````bash
 tar -xvf spinup.tar.bz2
-````bash
+````
