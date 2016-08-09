@@ -28,9 +28,9 @@ tar cvfj spinup.bz2 folder_pattern
 ````
  You can either set a folder pattern or make a spinup dir with any readme or input files.
 
-**NOTE** bz2 is max compression so slower than tar.gz
+ **NOTE** bz2 is max compression so slower than tar.gz
 
 4. Extract you data if you need it:
  ````bash
 tar -xvf spinup.tar.bz2
- ````
+````
