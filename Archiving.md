@@ -1,7 +1,6 @@
 When running ocean models you can end up with TBs of data, that you might not quite be ready to delete. So here's my archiving procedure for output binary/ netcdf files.
 
 1. Time average netcdf files
-
 ````bash
 #!/bin/bash
 for file in folder_pattern/fpat
