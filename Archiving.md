@@ -2,15 +2,15 @@ When running ocean models you can end up with TBs of data, that you might not qu
 
 1. Time average netcdf files
  ```bash
-        #!/bin/bash
-        for file in folder_pattern/fpat
-         do 
-          ncra -O "${file}" "${file}"
-         done
+#!/bin/bash
+for file in folder_pattern/fpat
+ do 
+  ncra -O "${file}" "${file}"
+ done
 ````
 
 2. Remove excess standard output. I only want one tile of info:
-````bash
+ ````bash
 #!/bin/bash
 for file in folder_pattern/fname
 do 
@@ -22,15 +22,15 @@ rm -f folder_pattern/fpat
 This takes you file STDOUT0001 (fname) and changes its name to output and then removes the rest using wild cards to establish you folder and file pattern.
 
 3. Now you have directories with timeaveraged outputs and only one STDOUT per run. Lets tar and compress them:
-````bash
+ ````bash
 #!/bin/bash
 tar cvfj spinup.bz2 folder_pattern
-````
+ ````
 You can either set a folder pattern or make a spinup dir with any readme or input files.
 
 **NOTE** bz2 is max compression so slower than tar.gz
 
 4. Extract you data if you need it:
-````bash
+ ````bash
 tar -xvf spinup.tar.bz2
-````
+ ````
