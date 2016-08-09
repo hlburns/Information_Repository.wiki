@@ -34,3 +34,7 @@ tar cvfj spinup.bz2 folder_pattern
  ````bash
 tar -xvf spinup.tar.bz2
 ````
+ or count the number of files with out decompressing
+ ````bash
+tar -jtvf spinup.tar.bz2 | wc -l
+````
