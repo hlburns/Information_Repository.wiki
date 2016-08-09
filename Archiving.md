@@ -1,9 +1,7 @@
 When running ocean models you can end up with TBs of data, that you might not quite be ready to delete. So here's my archiving procedure for output binary/ netcdf files.
 
 1. Time average netcdf files
-<br/><br/><pre><code>private bool ItemTwo()
-    {
-   
+<br/><br/><pre><code>
 ````bash
         #!/bin/bash
         for file in folder_pattern/fpat
@@ -11,7 +9,7 @@ When running ocean models you can end up with TBs of data, that you might not qu
           ncra -O "${file}" "${file}"
          done
 ````
-}</code></pre>
+</code></pre>
 
 2. Remove excess standard output. I only want one tile of info:
 ````bash
