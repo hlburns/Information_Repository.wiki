@@ -26,6 +26,8 @@ The most useful basic Unix comands!
 
 This is package of python modules, like your toolboxes in matlab. Recommended to use!
 
+* Some Starting Information:[Setting up] (http://nbviewer.jupyter.org/github/hlburns/ITintro/blob/master/Introducing_Python.ipynb?flush_cache=true) and [and getting started](http://nbviewer.jupyter.org/github/hlburns/ITintro/blob/master/Getting_started.ipynb?flush_cache=true)
+
 * [Ipythonnotebooks](https://github.com/hlburns/ITintro/wiki/Ipython-Notebooks)
 
 [These](http://nbviewer.ipython.org/github/hlburns/Notebooks/blob/master/Example_notebooks/Lorenz%20Differential%20Equations.ipynb) are a web based GUI for developing python scripts. You can add markdown comments (the same way I have written this wiki) and Latex maths to explain your code. It has inline plotting, terminal access and use a bash commands.
