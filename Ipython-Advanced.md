@@ -59,6 +59,10 @@ du -sh {.??,}*
 
 in home directory (see hidden folders!)
 
+### Multiple Virtual Environments ## 
+
+[Follow these steps!!](http://help.pythonanywhere.com/pages/IPythonNotebookVirtualenvs)
+
 ***
 
 ## 2) No screen ##
