@@ -3,8 +3,8 @@
 ## What is it? ##
 There a load of useful tutorials online [Here](http://nbviewer.ipython.org/)
 
-Basically write your python script as if it were a notebook through a web 
-browser. You can type in directly latex and html code to put pictures
+Basically, write your python script as if it were a notebook through a web 
+browser. You can type in directly latex and HTML code to put pictures
 and equations in. 
 It will convert itself into a python script or .tex file for you!
 It's really great to share stuff with people that aren't that familiar with
@@ -23,12 +23,11 @@ this will allow plots to show on the screen
  
    http://localhost:8888/
 
-I prefer to set up up to run remotely as its much faster!
+I prefer to setup up to run remotely as its much faster!
 
 ## Setting up ##
 
-*Please use the anaconda setup using setup command or if on your own 
- machine read the Anaconda file in this repository *
+*Please use the anaconda setup using setup command or if on your own machine, read the Anaconda file in this repository *
 
 [Offical info](http://ipython.org/ipython-doc/rel-1.1.0/interactive/public_server.html) steps don't quite work on the NOCS systems but probably will on your own computer.
 
@@ -83,7 +82,7 @@ Create a directory in your home dir for your notebooks e.g.
     mkdir notebooks
     cd notebooks
 
-5) now lets start the server:
+5) now let's start the server:
 
     screen -S nbserver
     ipython notebook --profile=nbtheia
@@ -156,7 +155,7 @@ Normally I find switching away from Pyside fixes most things!
 
 2) Kernal randomly dying with following error:
 
-    ipython notebook kernal died : cannot connect to X server localhost:20.0
+    ipython notebook kernel died : cannot connect to X server localhost:20.0
 
 FIX:
     %matplotlib inline
