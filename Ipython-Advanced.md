@@ -6,7 +6,7 @@
 
 Read the conda [cheatsheet](http://know.continuum.io/rs/387-XNW-688/images/conda-cheatsheet.pdf?mkt_tok=eyJpIjoiT0dOak9UTXdaakl3TVdNNCIsInQiOiJ3dWpOTkxxemZuanJ5WUlneVVxSVpxUysrakI1cXFkYlNoYUZScDJhZEY1NDZkZFJ0NEozTWpPYzFFYWhsRjAyc1VJeGtTUm1XU1gwVzdcLzRRNmtUZXVaOGg3bEhuSzZrd000WVllSWNBTkk9In0%3D)!
 ## 1) Virtual Environments ##
-If you want update and extral packages you can install them by setting up a virtual environment:
+If you want to update and extra packages you can install them by setting up a virtual environment:
 ````csh
     setup v2014.10.29 anaconda
     conda create -n my_anaconda --clone=/nerc/packages/anaconda/v2014.10.29/anaconda
@@ -33,9 +33,9 @@ You can now:
      conda update <package>
 ````
 
-For full integration with NOCs systems you need 3 environments: 1 for the old systems themis, tethys, theia etc and 2 for CentOS thalassa/ thalassa2 and typhoon *NB note ipython verison 4 has different syntax (thalassa new version!!!)*
+For full integration with NOCs systems, you need 3 environments: 1 for the old systems Themis, Tethys, Theia etc and 2 for CentOS Thalassa/ thalassa2 and typhoon *NB note ipython version 4 has different syntax (Thalassa new version!!!)*
 
-I added the following lines to my .bashrc to accommodate the short term requirement for multiple environments. There are a few library discrepancies between CentOS and SUSE when using Anaconda  
+I added the following lines to my .bashrc to accommodate the short-term requirement for multiple environments. There are a few library discrepancies between CentOS and SUSE when using Anaconda  
 
 ````bash
 
@@ -80,10 +80,10 @@ This will list all your processes to kill one of them:
 ## 3) Debugging ##
 
 
-Any time I find a problem I'll add the problem and fix here 
+Anytime I find a problem I'll add the problem and fix here 
 to help others save time:
 
-* Backends: Trouble with pyside/ matplotlib - you will need to edit:
+* Backends: Trouble with PySide/ matplotlib - you will need to edit:
 
    /noc/users/hb1g13/.config/matplotlib/matplotlibrc
  
