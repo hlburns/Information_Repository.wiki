@@ -52,13 +52,13 @@ I prefer to setup up to run remotely as its much faster!
  Ctrl+Z  will suspend this process and take you back to the terminal 
 
 3) Create a profile for a computer e.g. theia *if you are migrating from ipython notebooks skip this*
-    
+````bash
     ipython profile create nbtheia
     cd ~/.ipython/profile_nbtheia
-
+````
 4) now edit the ipython_notebook_config.py *if you are migrating from ipython notebooks skip this*
 add or uncomment the following lines:
-    
+````python
     c = get_config()
 
     # Kernel config
@@ -74,23 +74,23 @@ add or uncomment the following lines:
     c.NotebookApp.password = u'[Paste your key here]'
     # It is a good idea to put it on a known, fixed port
     c.NotebookApp.port = 9999
-
+````
 *If that key is no longer in your clipboard type:*
-
+````bash
     fg
-
+````
 *to resume the ipython session and recopy it*
 else just exit the session now.
 Create a directory in your home dir for your notebooks e.g.
-
+````bash
     mkdir notebooks
     cd notebooks
-
+````
 5) **now let's start the server:**
-
+````bash
     screen -S nbserver
     jupyter notebook --profile='~/.ipython/profile_nbtheia/ipython_notebook_config.py' &
-
+````
 This will start a screen session and launch the server
 
 6) On your own web browser go to 
