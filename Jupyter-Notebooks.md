@@ -113,9 +113,9 @@ Now detach the screen so you can close the terminal window
  still runs*
 
 If you want to reattach the screen 
-
+````bash
     screen -r nbserver
-
+````
 I'm super lazy so I've set up aliases in my .cshrc 
 nbtheia etc to start the server and then I've bookmarked the IP addresses.
 
