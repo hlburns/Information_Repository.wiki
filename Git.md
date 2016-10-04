@@ -14,8 +14,8 @@ Please use version 1.8 or later - I use 2.1
        and tethys work fine
 
 **NB** The system has a git-scm under the setup command
-       I can't find a away to get this run smoothly with
-   out ssh keys etc. If anyone finds a way please put
+       I can't find a way to get this run smoothly without
+ ssh keys etc. If anyone finds a way please put
    it here!
 
 Download the source code from github Git.2.10 etc
