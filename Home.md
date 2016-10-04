@@ -1,6 +1,6 @@
 # IT Tips for Ocean Scientists at NOCS #
 
-This is the full repository to [my github page](http://hlburns.github.io/ITintro/).
+This is the full repository to [my GitHub page](http://hlburns.github.io/ITintro/).
 A set of notes for both myself and others written in [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ## Getting Started ##
@@ -8,11 +8,11 @@ A set of notes for both myself and others written in [markdown](https://github.c
 * [example_.cshrc](https://github.com/hlburns/ITintro/wiki/.example_.cshrc)
 * [example_.login](https://github.com/hlburns/ITintro/blob/master/example_.login)
 
-The above help set up your UNIX environment
+The above help set-up your UNIX environment
 
 * [top30.pdf](https://github.com/hlburns/ITintro/blob/master/top30.pdf)
 
-The most useful basic Unix comands!
+The most useful basic Unix commands!
 
 ## Remote File systems ##
 
@@ -24,11 +24,11 @@ The most useful basic Unix comands!
 
 * [Anaconda](https://github.com/hlburns/ITintro/blob/master/Anaconda)
 
-This is package of python modules, like your toolboxes in matlab. Recommended to use!
+This is a package of python modules, like your toolboxes in Matlab. Recommended to use!
 
 * [Ipythonnotebooks](https://github.com/hlburns/ITintro/wiki/Ipython-Notebooks)
 
-[These](http://nbviewer.ipython.org/github/hlburns/Notebooks/blob/master/Example_notebooks/Lorenz%20Differential%20Equations.ipynb) are a web based GUI for developing python scripts. You can add markdown comments (the same way I have written this wiki) and Latex maths to explain your code. It has inline plotting, terminal access and use a bash commands.
+[These](http://nbviewer.ipython.org/github/hlburns/Notebooks/blob/master/Example_notebooks/Lorenz%20Differential%20Equations.ipynb) are a web based GUI for developing python scripts. You can add markdown comments (the same way I have written this wiki) and Latex maths to explain your code. It has inline plotting, terminal access and use bash commands.
 These notebooks can be transferred into a normal python script with the click of a button and give you access to your scripts from any computer with VPN and a web browser! 
 
 * Some starting information: [Setting up] (http://nbviewer.jupyter.org/github/hlburns/ITintro/blob/master/Introducing_Python.ipynb?flush_cache=true) and [ getting started](http://nbviewer.jupyter.org/github/hlburns/ITintro/blob/master/Getting_started.ipynb?flush_cache=true)
@@ -36,7 +36,7 @@ These notebooks can be transferred into a normal python script with the click of
 * [Ipython Advanced tips](https://github.com/hlburns/ITintro/wiki/Ipython-Advanced)
 
 A few tips for users of Ipython Notebooks.
-E.g.Once you've learnt python and set up a notebook server, you might want to set up you're own environment rather than the default one. As well as debugging 
+E.g.Once you've learnt python and set up a notebook server, you might want to set up your own environment rather than the default one. As well as debugging 
 
 ## BASH ##
 
@@ -56,11 +56,11 @@ Useful commands I've found and want to remember!
 
 * [NCO_Useful](https://github.com/hlburns/ITintro/wiki/NCO)
 
-The NetCdf Operators are invaluable tools for quick manipulation of NetCDF files. Here I add a list of commands I use and want for reference! Perhaps a good starting point!
+The NetCDF Operators are invaluable tools for quick manipulation of NetCDF files. Here I add a list of commands I use and want for reference! Perhaps a good starting point!
 
 * [ncview_intsall](https://github.com/hlburns/ITintro/blob/master/ncview_intsall)
 
-ncview allows you to view netcdf files! I have a tinkered my setup so much I require my own build of ncview to work, here's the commands I used to build it!
+ncview allows you to view NetCDF files! I have a tinkered my setup so much I require my own build of ncview to work, here are the commands I used to build it!
 
 ## Version Control ##
 
@@ -69,7 +69,7 @@ ncview allows you to view netcdf files! I have a tinkered my setup so much I req
 How to setup online git hub repository on NOCS
 [Free private repositories for students!](https://education.github.com/pack)
 
-## High Performance Computing ##
+## High-Performance Computing ##
 See the IT pages first!!
 
 * [example_SLURMMPI](https://github.com/hlburns/ITintro/blob/master/example_SLURMMPI)
@@ -92,4 +92,4 @@ Iridis uses PRS rather than slurm
 
 * [Thesis Template](https://github.com/hlburns/ITintro/blob/master/thesisTemplate.tex)
 
-Dr Maike Sonnewald kindly provided her latex master template for the correct to the guidlines Phd Thesis!
+Dr Maike Sonnewald kindly provided her latex master template for the correct to the guidelines Ph.D. Thesis!
