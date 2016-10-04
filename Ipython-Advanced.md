@@ -4,7 +4,7 @@
 2. No screen sessions                             
 3. Debugging                                      
 
-
+Read the conda [cheatsheet](http://know.continuum.io/rs/387-XNW-688/images/conda-cheatsheet.pdf?mkt_tok=eyJpIjoiT0dOak9UTXdaakl3TVdNNCIsInQiOiJ3dWpOTkxxemZuanJ5WUlneVVxSVpxUysrakI1cXFkYlNoYUZScDJhZEY1NDZkZFJ0NEozTWpPYzFFYWhsRjAyc1VJeGtTUm1XU1gwVzdcLzRRNmtUZXVaOGg3bEhuSzZrd000WVllSWNBTkk9In0%3D)!
 ## 1) Virtual Environments ##
 If you want update and extral packages you can install them by setting up a virtual environment:
 ````csh
