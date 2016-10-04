@@ -2,7 +2,7 @@
 
 *NB_IN PROGRESS*
 
-We use netcdf files in oceanography a 
+We use NetCDF files in oceanography a 
 lot. C is not the most familiar language 
 to most of us, but it's fast and efficient.
 The NCO are built using C so are super fast 
