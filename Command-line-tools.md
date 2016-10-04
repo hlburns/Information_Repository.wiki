@@ -11,8 +11,8 @@
 ````bash
     grep -v "phrases to be removed" File1 > Fileminusline
 ````
-*I autogen .bib files and this is great for removing 
- urls and other crap*
+*I autogenerate .bib files and this is great for removing 
+ URLs and other crap*
 
 # sed #
 ````bash
@@ -41,7 +41,7 @@ for i in {0..300}
 
 ````
 
-This takes file J0 finds the line next0 and replaces it with next2 in new file called J2 and so on...
+This takes file J0 finds the line next0 and replaces it with next2 in the new file called J2 and so on...
 You need to ````` chmod 755 autogenfile.sh```` and then just run it to autogenerate files from your starting file.
  
 # bash #
@@ -49,7 +49,7 @@ You need to ````` chmod 755 autogenfile.sh```` and then just run it to autogener
     while [ -d /proc/PROCID ]; do sleep 1; done && command &
 ````
  If you want to go to lunch but in 5 mins you need to run
- the next command after another just find the tasks ID 
+ the next command after another just finds the tasks ID 
  using ps and tell it to sleep until its done:
 ````bash
     ps fe -u $USER # [list all my processes]
@@ -63,13 +63,13 @@ Compare two columns of different files and print if it matches
 awk 'NR==FNR{c[$1]++;next};c[$1] == 0' file1 file2 
 ````
 
-this gives some specific info for the computer to read in file and save in a "c array" the ````c[$1]```` tell its to look at column 1
+this gives some specific info for the computer to read in the file and save in a "c array" the ````c[$1]```` tell its to look at column 1
 
 # File sizes #
 
 ````bash
 
-du -sh * # Size of folders in directory
+du -sh * # Size of folders in a directory
 
 du -sh {.??,}* # include hidden folders!
 
