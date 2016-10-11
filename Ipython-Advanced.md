@@ -5,7 +5,35 @@
 3. Debugging                                      
 
 Read the conda [cheatsheet](http://know.continuum.io/rs/387-XNW-688/images/conda-cheatsheet.pdf?mkt_tok=eyJpIjoiT0dOak9UTXdaakl3TVdNNCIsInQiOiJ3dWpOTkxxemZuanJ5WUlneVVxSVpxUysrakI1cXFkYlNoYUZScDJhZEY1NDZkZFJ0NEozTWpPYzFFYWhsRjAyc1VJeGtTUm1XU1gwVzdcLzRRNmtUZXVaOGg3bEhuSzZrd000WVllSWNBTkk9In0%3D)!
-## 1) Virtual Environments ##
+
+## 1) Virtual Environments Does not work with current version of conda! ##
+
+### Alternative ###
+**in bash**
+
+````bash
+
+module load anaconda
+conda create -n CentOS python
+source activate CentOS 
+````
+
+You must keep module load anaconda in your .login or .bash_profile
+
+**Old systems **
+
+````bash
+
+setup load anaconda
+bash
+conda create -n SLED python
+source activate SLED 
+````
+You must keep setup anaconda in your .login
+
+You must maintain 2 environments to use both operating systems. If you use ipython you will need to look at kernel spec:
+[Follow these steps!!](http://help.pythonanywhere.com/pages/IPythonNotebookVirtualenvs)
+
 If you want to update and extra packages you can install them by setting up a virtual environment:
 ````csh
     setup v2014.10.29 anaconda
