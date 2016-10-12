@@ -35,7 +35,7 @@ These notebooks can be transferred into a normal python script with the click of
 
 * Some starting information: [Setting up] (http://nbviewer.jupyter.org/github/hlburns/ITintro/blob/master/Introducing_Python.ipynb?flush_cache=true) and [ getting started](http://nbviewer.jupyter.org/github/hlburns/ITintro/blob/master/Getting_started.ipynb?flush_cache=true)
 
-* [Ipython Advanced tips](https://github.com/hlburns/ITintro/wiki/Ipython-Advanced)
+* [Some advance tips for conda and notebooks. Including virtual environments](https://github.com/hlburns/ITintro/wiki/Notebooks-and-conda-extra)
 
 A few tips for users of Ipython Notebooks.
 E.g.Once you've learnt python and set up a notebook server, you might want to set up your own environment rather than the default one. As well as debugging 
