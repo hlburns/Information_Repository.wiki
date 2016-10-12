@@ -22,11 +22,13 @@ The most useful basic Unix commands!
 
 ## Python ##
 
-* [Anaconda](https://github.com/hlburns/ITintro/blob/master/Anaconda)
+* [Getting started](https://github.com/hlburns/ITintro/wiki/Jupyter-Notebooks) 
+
+* [Anaconda and Ipython notebooks (click here for introduction)](https://github.com/hlburns/ITintro/blob/master/Introducing_Python.ipynb)
 
 This is a package of python modules, like your toolboxes in Matlab. Recommended to use!
 
-* [Ipythonnotebooks](https://github.com/hlburns/ITintro/wiki/Ipython-Notebooks)
+* [Ipythonnotebooks](https://github.com/hlburns/ITintro/wiki/Ipython-Notebooks) or the new [Jupyter notebooks](https://github.com/hlburns/ITintro/wiki/Jupyter-Notebooks)
 
 [These](http://nbviewer.ipython.org/github/hlburns/Notebooks/blob/master/Example_notebooks/Lorenz%20Differential%20Equations.ipynb) are a web based GUI for developing python scripts. You can add markdown comments (the same way I have written this wiki) and Latex maths to explain your code. It has inline plotting, terminal access and use bash commands.
 These notebooks can be transferred into a normal python script with the click of a button and give you access to your scripts from any computer with VPN and a web browser! 
