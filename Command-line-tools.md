@@ -76,3 +76,7 @@ du -sh {.??,}* # include hidden folders!
 ````
 
 in home directory (see hidden folders!)
+
+# Latex diff #
+
+latexdiff --append-context2cmd="abstract" file_original.tex file_edited.tex > changes.tex &
