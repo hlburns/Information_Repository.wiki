@@ -34,12 +34,14 @@ ServerAliveInterval 240
 
 With forwarding:
 
-`User $USER
+```bash
+User $USER
 ForwardAgent yes
 ForwardX11 yes
 Hostname theia.noc.soton.ac.uk
 IdentityFile ~/.ssh/id_rsa_theia
-ServerAliveInterval 240`
+ServerAliveInterval 240
+```
 
 ## Launching the Notebook ##
 
