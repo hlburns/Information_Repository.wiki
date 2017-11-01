@@ -38,7 +38,7 @@ ForwardX11 yes
 Hostname theia.noc.soton.ac.uk
 IdentityFile ~/.ssh/id_rsa_theia
 ServerAliveInterval 240`
-`
+
 ## Launching the Notebook ##
 
 Make sure the config file is set up to run on localhost and set up for your port of choice e.g. 9999
