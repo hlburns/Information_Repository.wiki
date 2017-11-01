@@ -22,13 +22,15 @@ you should now be able to log in without entering a password.
 ## Config files and forwarding ##
 Then edit your .ssh/config file . E.g. for thalassa using vpn. With out vpn you need an extra line to route through the gateway machine
 
-`Host thalassa
+```bash
+Host thalassa
 User $USER
 ForwardAgent yes
 ForwardX11 yes
 Hostname thalassa.noc.soton.ac.uk
 IdentityFile ~/.ssh/id_rsa_thalassa
-ServerAliveInterval 240`
+ServerAliveInterval 240
+```
 
 With forwarding:
 
