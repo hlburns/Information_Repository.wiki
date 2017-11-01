@@ -50,3 +50,7 @@ Now that the notebook is running on your local machine set up the tunnel:
 `ssh -N -f -L localhost:9999:localhost:9999 $USER@theia`
 
 Now you can access the notebook at localhost:9999 in your browser.
+
+## Links ##
+[Notebooks via tunneling](https://coderwall.com/p/ohk6cg/remote-access-to-ipython-notebooks-via-ssh)
+[SSH KEYS](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
