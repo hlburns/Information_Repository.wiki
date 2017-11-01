@@ -89,7 +89,7 @@ Create a directory in your home dir for your notebooks e.g.
 5) **now let's start the server:**
 ````bash
     screen -S nbserver
-    jupyter notebook --profile='~/.ipython/profile_nbtheia/ipython_notebook_config.py' &
+    jupyter notebook --config='../../.ipython/profile_theia/ipython_notebook_config.py' 
 ````
 This will start a screen session and launch the server
 
