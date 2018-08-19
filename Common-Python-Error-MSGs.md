@@ -6,5 +6,5 @@ I have decided to collate a bunch of more cryptic error messages and their gener
 |---|---|---|
 |  UnicodeWarning:   | symbol or non standard character in string. | add interpreter flag:  r'$\latex$' or u' acentented letter' |  
 |   |   |   |  
-| ---  |  --- | ---  |   
+
 
