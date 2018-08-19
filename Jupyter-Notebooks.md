@@ -1,10 +1,9 @@
-# Jupypter Notebooks #
+# Jupyter Notebooks #
 
 ## What is it? ##
 There a load of useful tutorials online [Here](http://nbviewer.ipython.org/)
 
-Basically, write your python script as if it were a notebook through a web 
-browser. You can type in directly latex and HTML code to put pictures
+Basically, write your python script as if it were a notebook through a web browser. You can type in directly latex and HTML code to put pictures
 and equations in. 
 It will convert itself into a python script or .tex file for you!
 It's really great to share stuff with people that aren't that familiar with
@@ -119,7 +118,28 @@ If you want to reattach the screen
 I'm super lazy so I've set up aliases in my .cshrc 
 nbtheia etc to start the server and then I've bookmarked the IP addresses.
 
-### NB!!!! From outside the uni network you must VPN! ###
+## OPEN SSL ##
+
+This will allow you to set up a certificate for the ipython notebook server
+Download latest [here](https://www.openssl.org/source/)
+
+Extract and cd into enclosing directory and run the following commands to build your own OpenSSL
+
+To build:
+```
+./config --prefix=/noc/users/$USER --openssldir=/noc/users/$USER/openssl
+make && make install
+```
+
+This will add the openssl executable to your ~/bin dir so should work straight away
+
+You can check with
+
+```
+which openssl
+````
+
+should give you your ~/bin/openssl
 
 ### Troubleshooting ### 
 
