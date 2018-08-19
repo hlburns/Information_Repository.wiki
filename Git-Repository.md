@@ -20,7 +20,7 @@ The readme file can be written in markdown and contain the following information
 
 * License information
 
-## Commits ##
+## 2. Commits ##
 
 Udacity provides a fantastic style guide for commit messages found [HERE](http://udacity.github.io/git-styleguide/).
 
