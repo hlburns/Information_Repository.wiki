@@ -6,9 +6,9 @@ These notes are written in [markdown](https://github.com/adam-p/markdown-here/wi
 
 ## UNIX ##
  
-* [top30.pdf](https://github.com/hlburns/ITintro/blob/master/top30.pdf)
+* [top30.pdf](https://github.com/hlburns/ITintro/blob/master/top30.pdf) The most useful basic Unix commands!
 
-The most useful basic Unix commands!
+* [Useful command line tools](https://github.com/hlburns/Information_Repository/wiki/Command-line-tools)
 
 ## Remote File systems ##
 
@@ -33,6 +33,7 @@ These notebooks can be transferred into a normal python script with the click of
 
 * [Some advance tips for conda and notebooks. Including virtual environments](https://github.com/hlburns/ITintro/wiki/Notebooks-and-conda-extra)
 
+* [Common Error messages](https://github.com/hlburns/Information_Repository/wiki/Common-Python-Error-MSGs)
 A few tips for users of Ipython Notebooks.
 E.g.Once you've learnt python and set up a notebook server, you might want to set up your own environment rather than the default one. As well as debugging 
 
@@ -60,10 +61,13 @@ ncview allows you to view NetCDF files!
 
 * [Git](https://github.com/hlburns/ITintro/wiki/Git)
 
+* [Git tips](https://github.com/hlburns/Information_Repository/wiki/Git-Repository)
+
 How to set up online git hub repository, [Free private repositories for students!](https://education.github.com/pack)
 
 ## High-Performance Computing ##
 
+* [Overview](https://github.com/hlburns/Information_Repository/blob/master/SeveranceHPC.pdf)
 
 * [example_SLURMMPI](https://github.com/hlburns/ITintro/blob/master/example_SLURMMPI)
 
