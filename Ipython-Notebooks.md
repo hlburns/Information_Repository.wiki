@@ -1,10 +1,11 @@
 # Ipython Notebooks #
 
+**Ipython notebooks are now depricated, please use Jupyter notebooks**
+
 ## What is it? ##
 There a load of useful tutorials online [Here](http://nbviewer.ipython.org/)
 
-Basically, write your python script as if it were a notebook through a web 
-browser. You can type in directly latex and HTML code to put pictures
+Basically, write your python script as if it were a notebook through a web browser. You can type in directly latex and HTML code to put pictures
 and equations in. 
 It will convert itself into a python script or .tex file for you!
 It's really great to share stuff with people that aren't that familiar with
