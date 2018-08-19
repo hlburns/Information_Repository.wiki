@@ -1,15 +1,11 @@
-# IT Tips for Ocean Scientists at NOCS #
+# IT Tips for myself and others #
 
-This is the full repository to [my GitHub page](http://hlburns.github.io/ITintro/).
-A set of notes for both myself and others written in [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+In 2014-2016 I ran an introduction to the NOC UNIX systems, hosting a repository to [my GitHub page](http://hlburns.github.io/ITintro/). I will continue to host these notes but in a more generalised manner since leaving NOC.
 
-## Getting Started ##
+These notes are written in [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-* [example_.cshrc](https://github.com/hlburns/ITintro/wiki/.example_.cshrc)
-* [example_.login](https://github.com/hlburns/ITintro/blob/master/example_.login)
-
-The above help set-up your UNIX environment
-
+## UNIX ##
+ 
 * [top30.pdf](https://github.com/hlburns/ITintro/blob/master/top30.pdf)
 
 The most useful basic Unix commands!
@@ -18,7 +14,7 @@ The most useful basic Unix commands!
 
 * [SSHFS](https://github.com/hlburns/ITintro/wiki/SSHFS):
 
-[A useful file mounter for accessing your NOC files from home!](https://www.digitalocean.com/community/tutorials/how-to-use-sshfs-to-mount-remote-file-systems-over-ssh)
+[A useful file mounter for accessing your server files from home!](https://www.digitalocean.com/community/tutorials/how-to-use-sshfs-to-mount-remote-file-systems-over-ssh)
 
 ## Python ##
 
@@ -44,10 +40,6 @@ E.g.Once you've learnt python and set up a notebook server, you might want to se
 
 * [bash](https://github.com/hlburns/ITintro/wiki/bash)
 
-A little info on bash
-
-* [.bashrc](https://github.com/hlburns/ITintro/wiki/bash)
-
 If you swap to bash here's a .bashrc to get you started
 
 * [command_line_tools](https://github.com/hlburns/ITintro/wiki/Command-line-tools)
@@ -62,17 +54,16 @@ The NetCDF Operators are invaluable tools for quick manipulation of NetCDF files
 
 * [ncview_intsall](https://github.com/hlburns/ITintro/blob/master/ncview_intsall)
 
-ncview allows you to view NetCDF files! I have a tinkered my setup so much I require my own build of ncview to work, here are the commands I used to build it!
+ncview allows you to view NetCDF files! 
 
 ## Version Control ##
 
 * [Git](https://github.com/hlburns/ITintro/wiki/Git)
 
-How to setup online git hub repository on NOCS
-[Free private repositories for students!](https://education.github.com/pack)
+How to set up online git hub repository, [Free private repositories for students!](https://education.github.com/pack)
 
 ## High-Performance Computing ##
-See the IT pages first!!
+
 
 * [example_SLURMMPI](https://github.com/hlburns/ITintro/blob/master/example_SLURMMPI)
 
@@ -88,10 +79,11 @@ Run a series of jobs automatically etc
 
 * [example_PBSMPI](https://github.com/hlburns/ITintro/blob/master/example_PBSMPI)
 
-Iridis uses PRS rather than slurm
 
-## Other ##
+## NOC specific (will no be updated) ##
 
+* [example_.cshrc](https://github.com/hlburns/ITintro/wiki/.example_.cshrc)
+* [example_.login](https://github.com/hlburns/ITintro/blob/master/example_.login)
 * [Thesis Template](https://github.com/hlburns/ITintro/blob/master/thesisTemplate.tex)
 
-Dr Maike Sonnewald kindly provided her latex master template for the correct to the guidelines Ph.D. Thesis!
+Dr Maike Sonnewald kindly provided her latex master template for the correct to the guidelines PhD Thesis for Southampton university!
